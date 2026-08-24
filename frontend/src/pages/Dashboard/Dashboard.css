@@ -1,0 +1,57 @@
+.page {
+  padding: 1.5rem;
+}
+
+.page h1 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card {
+  background: #fff;
+  padding: 1.2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-weight: 600;
+}
+
+.stat-card span {
+  color: #6b7280;
+}
+
+.stat-card strong {
+  font-size: 1.5rem;
+}
+
+.stat-card.income strong { color: #10b981; }
+.stat-card.expense strong { color: #ef4444; }
+.stat-card.balance strong { color: #3b82f6; }
+.stat-card.budget strong { color: #f59e0b; }
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1rem;
+}
+
+.chart-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+}
+
+.chart-card h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
